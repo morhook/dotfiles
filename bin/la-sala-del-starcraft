@@ -10,7 +10,7 @@ fi
 if [ "$XDG_SESSION_TYPE" = "wayland" ]; then
 
   if [ "$XDG_SESSION_DESKTOP" = "hyprland" ]; then
-    cp $HOME/.config/hypr/la-sala-del-starcraft.conf $HOME/.config/hypr/monitors.conf
+    ln -sfn "$HOME/.config/hypr/la-sala-del-starcraft.conf" "$HOME/.config/hypr/monitors.conf"
     pkill -SIGUSR2 waybar
   fi
 else

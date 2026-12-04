@@ -27,6 +27,6 @@ fi
 
 
 if [ "$XDG_SESSION_DESKTOP" = "hyprland" ]; then
-  cp $HOME/.config/hypr/home.conf $HOME/.config/hypr/monitors.conf
+  ln -sfn "$HOME/.config/hypr/home.conf" "$HOME/.config/hypr/monitors.conf"
   restart-waybar
 fi
