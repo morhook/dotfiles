@@ -1,6 +1,6 @@
 #!/bin/sh
 
-start-opendeck
+stream-controller
 restart-midi.sh
 
 if ps aux | rg -v rg | rg librepods; then
