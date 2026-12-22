@@ -1,7 +1,7 @@
 #!/bin/sh
 
 stream-controller
-restart-midi.sh
+restart-midi
 
 if ps aux | rg -v rg | rg librepods; then
   pkill librepods
@@ -22,7 +22,7 @@ fi
 
 
 if [ "$XDG_SESSION_DESKTOP" = "hyprland" ]; then
-  ln -sfn "$HOME/.config/hypr/home.conf" "$HOME/.config/hypr/monitors.conf"
+  ln -sfn "$HOME/.config/hypr/starcraft2.conf" "$HOME/.config/hypr/monitors.conf"
   restart-waybar
 
   hyprctl dispatch focusmonitor eDP-1
